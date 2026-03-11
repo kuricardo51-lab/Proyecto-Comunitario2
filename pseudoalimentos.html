@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudoalimentos y sus efectos</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f8;
+}
+
+.contenedor{
+    display:grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height:100vh;
+}
+
+header{
+    background:#ffb6c1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:50px;
+}
+
+.imagendiabetes{
+    display:flex;               
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:#e9f2ff;
+}
+
+.imagendiabetes img{
+    max-width:90%;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+main{
+    padding:30px;
+}
+
+.tarjetas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.card h3{
+    margin-top:0;
+    color:#0d6efd;
+}
+
+.card p{
+    text-align:justify;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header>
+    <h1>Pseudoalimentos y su impacto en la salud</h1>
+    <p>Conoce qué son y por qué es importante evitarlos</p>
+</header>
+<a href="jadelvi2.html">
+<img src=home.jpg height=50px width=50px>
+</a><br>
+<section class="imagendiabetes">
+    <img src=pseudoalimentos.jpg  alt="Imagen sobre pseudoalimentos">
+</section>
+
+<main>
+    <div class="tarjetas">
+
+        <div class="card">
+            <h3>¿Qué son los pseudoalimentos?</h3>
+            <p>
+                Los pseudoalimentos son productos ultraprocesados que parecen
+                alimentos reales pero contienen grandes cantidades de azúcar,
+                grasas, sal y aditivos artificiales.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Ejemplos comunes</h3>
+            <p>
+                Algunos ejemplos son refrescos, papas fritas industriales,
+                dulces, comida rápida y productos muy procesados que tienen
+                poco valor nutricional.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Consecuencias para la salud</h3>
+            <p>
+                Consumir pseudoalimentos con frecuencia puede provocar
+                obesidad, diabetes, presión alta y otros problemas de salud,
+                por lo que se recomienda limitar su consumo.
+            </p>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    Consejo: Prefiere alimentos naturales como frutas, verduras y comida casera para mantener una mejor salud.
+</footer>
+
+</div>
+
+</body>
+</html>

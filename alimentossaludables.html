@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alimentos Saludables</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f8;
+}
+
+.contenedor{
+    display:grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height:100vh;
+}
+
+header{
+    background:#ffb6c1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:50px;
+}
+
+.imagenalimentos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.imagenalimentos img{
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+main{
+    padding:30px;
+}
+
+.tarjetas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.card h3{
+    margin-top:0;
+    color:#0d6efd;
+}
+
+.card p{
+    text-align:justify;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header>
+    <h1>Alimentos Saludables para una Buena Nutrición</h1>
+    <p>La alimentación equilibrada es clave para una vida sana</p>
+</header>
+
+<a href="jadelvi2.html">
+<img src="home.jpg" height="50px" width="50px">
+</a>
+
+<section class="imagenalimentos">
+    <img src="alimentossaludables.jpg" height="300px" width="350px">
+</section>
+
+<main>
+    <div class="tarjetas">
+
+        <div class="card">
+            <h3>Frutas y verduras</h3>
+            <p>
+                Las frutas y verduras aportan vitaminas, minerales y fibra.
+                Consumirlas diariamente ayuda a fortalecer el sistema
+                inmunológico y mejorar la salud general.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Proteínas saludables</h3>
+            <p>
+                Alimentos como pollo, pescado, huevos, frijoles y
+                legumbres proporcionan proteínas necesarias para el
+                crecimiento, la reparación de tejidos y la energía.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Importancia de una dieta equilibrada</h3>
+            <p>
+                Comer de manera balanceada ayuda a mantener un peso
+                saludable, prevenir enfermedades y mejorar el
+                funcionamiento del cuerpo.
+            </p>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    Consejo: Incluye frutas, verduras, proteínas y suficiente agua en tu alimentación diaria.
+</footer>
+
+</div>
+
+</body>
+</html>

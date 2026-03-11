@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Información sobre la Presión Arterial</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f8;
+}
+
+.contenedor{
+    display:grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height:100vh;
+}
+
+header{
+    background:#ffb6c1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:50px;
+}
+
+.imagendiabetes{
+    display:flex;               
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:#e9f2ff;
+}
+
+.imagendiabetes img{
+    max-width:90%;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+main{
+    padding:30px;
+}
+
+.tarjetas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.card h3{
+    margin-top:0;
+    color:#0d6efd;
+}
+
+.card p{
+    text-align:justify;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header>
+    <h1>La Presión Arterial: Importancia de Mantenerla Bajo Control</h1>
+    <p>Conoce cómo cuidar tu corazón y tu salud</p>
+</header>
+<a href="jadelvi2.html">
+<img src=home.jpg height=50px width=50px>
+</a><br>
+<section class="imagendiabetes">
+    <img src=presionarterial.jpg height=250px width=250px alt="Imagen representativa sobre la presión arterial">
+	
+</section>
+
+<main>
+    <div class="tarjetas">
+
+        <div class="card">
+            <h3>¿Qué es la presión arterial?</h3>
+            <p>
+                La presión arterial es la fuerza con la que la sangre empuja contra
+                las paredes de las arterias cuando el corazón bombea sangre al cuerpo.
+                Mantenerla en niveles adecuados es esencial para la salud.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Tipos de presión arterial</h3>
+            <p>
+                Existen dos valores importantes: la presión sistólica, que ocurre
+                cuando el corazón se contrae, y la presión diastólica, que sucede
+                cuando el corazón se relaja entre latidos.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Cómo prevenir problemas</h3>
+            <p>
+                Para mantener una presión arterial saludable es importante reducir
+                el consumo de sal, hacer ejercicio regularmente, mantener un peso
+                adecuado y evitar el estrés excesivo.
+            </p>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    Consejo: Revisa tu presión arterial regularmente, mantén una dieta balanceada y realiza actividad física para cuidar tu corazón.
+</footer>
+
+</div>
+
+</body>
+</html>
